@@ -2,7 +2,7 @@
 
 **Course:** CS-3105 Machine Learning Lab
 **Lab Instructor:** Engr. Muhammad Awais
-**Name:** __Sughra Mumshad____________  **Roll No:** ____2024-SE-13__________
+**Name:** Sughra Mumshad **Roll No:** 2024-SE-13
 
 ## Overview
 
